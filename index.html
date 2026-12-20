@@ -92,7 +92,7 @@ nav ul a:hover{opacity:1;color:var(--sun)}
 <section id="episodios">
  <div class="wrap">
   <h2>Temporada 1</h2>
-  <p class="lead">Ocho aventuras de un minuto. Cada una deja un mensaje: orden, valentía, trabajo en equipo y la historia de la librería.</p>
+  <p class="lead">Ocho aventuras de un minuto, todas para ver aquí. Cada una deja un mensaje: orden, valentía, trabajo en equipo y la historia de la librería.</p>
   <div class="eps" id="eps"></div>
  </div>
 </section>
@@ -206,9 +206,9 @@ dialog button{min-width:44px;min-height:44px;border-radius:999px;border:0;backgr
 {
 const SERIE="https://www.elbarquito.cl/la-serie-de-barqi";
 const EPS=[
- {n:1,t:"¡Nace BARQI!",d:"Una hoja de papel cobra vida en el mesón y conoce a sus nuevos amigos."},
- {n:2,t:"El Monstruo de las Listas",d:"Una tormenta morada despierta al monstruo que siempre pide más útiles."},
- {n:3,t:"Rumbo al nuevo puerto",d:"BARQI descubre un puerto nuevo… ¡en el celular!"},
+ {n:1,t:"¡Nace BARQI!",d:"Una hoja de papel cobra vida en el mesón y conoce a sus nuevos amigos.",v:"media/ep1.mp4",p:"media/p1.jpg"},
+ {n:2,t:"El Monstruo de las Listas",d:"Una tormenta morada despierta al monstruo que siempre pide más útiles.",v:"media/ep2.mp4",p:"media/p2.jpg"},
+ {n:3,t:"Rumbo al nuevo puerto",d:"BARQI descubre un puerto nuevo… ¡en el celular!",v:"media/ep3.mp4",p:"media/p3.jpg"},
  {n:4,t:"La lista perdida",d:"Orden a bordo. Tip: sácale una foto a tu lista.",v:"media/ep4.mp4",p:"media/p4.jpg"},
  {n:5,t:"Lapi sin punta",d:"Pedir ayuda también es ser valiente.",v:"media/ep5.mp4",p:"media/p5.jpg"},
  {n:6,t:"Viaje a 1978",d:"Un homenaje a la Vega Techada y al primer barquito.",v:"media/ep6.mp4",p:"media/p6.jpg"},
@@ -228,7 +228,7 @@ document.getElementById("eps").innerHTML=EPS.map(e=>e.v
  ?`<button class="ep" data-ep="${e.n}"><div class="th"><img src="${e.p}" alt="" loading="lazy" width="800" height="450"><span class="n">Ep. ${e.n}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></button>`
  :`<a class="ep" href="${SERIE}"><div class="th"><div class="ext">Ver en elbarquito.cl</div><span class="n">Ep. ${e.n}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></a>`).join("");
 const MON=`<div class="monster"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M15 85C10 50 25 18 50 18s40 32 35 67c-8-6-14-6-18 0-6-6-12-6-17 0-5-6-11-6-17 0-5-6-10-6-18 0z" fill="#9b6fd6"/><circle cx="38" cy="46" r="9" fill="#fff"/><circle cx="62" cy="46" r="9" fill="#fff"/><circle cx="40" cy="48" r="4" fill="#1f3a5f"/><circle cx="60" cy="48" r="4" fill="#1f3a5f"/><path d="M36 66q14 10 28 0" stroke="#1f3a5f" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="66" y="58" width="22" height="28" rx="3" fill="#fbf1dc" transform="rotate(12 77 72)"/><path d="M70 66h14M70 72h14M70 78h10" stroke="#b9c2cf" stroke-width="2" transform="rotate(12 77 72)"/></svg></div>`;
-document.getElementById("cast").innerHTML=CAST.map(([k,n,d])=>`<article class="who">${k==="monstruo"?MON:`<img src="media/c-${k}.jpg" alt="${esc(n)}" loading="lazy" width="360" height="360">`}<div class="tx"><h3>${esc(n)}</h3><p>${esc(d)}</p></div></article>`).join("");
+document.getElementById("cast").innerHTML=CAST.map(([k,n,d])=>`<article class="who">${k==="monstruo"?`<img src="media/c-monstruo.png" alt="${esc(n)}" loading="lazy" width="360" height="360" style="background:#5b3f8c;object-fit:contain">`:`<img src="media/c-${k}.jpg" alt="${esc(n)}" loading="lazy" width="360" height="360">`}<div class="tx"><h3>${esc(n)}</h3><p>${esc(d)}</p></div></article>`).join("");
 const dlg=document.getElementById("dlg"),vid=document.getElementById("vid"),T=document.getElementById("dlgT");
 const playable=EPS.filter(e=>e.v);let cur=0;
 function open(n){const i=playable.findIndex(e=>e.n===n);if(i<0)return;cur=i;load();if(!dlg.open)dlg.showModal();vid.play().catch(()=>{})}
