@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BARQI y sus amigos · El Barquito: un viaje que continúa</title>
-<meta name="claude:search" content="Sitio infantil de la serie animada BARQI y sus amigos, el barquito de papel mascota de Librería El Barquito de Los Ángeles. Muestra los episodios de un minuto con su reproductor, los personajes, la historia de la librería desde 1978 y los cuadernos para colorear. Colores vivos de dibujo animado sobre azul noche y crema.">
+<meta name="claude:search" content="Sitio infantil de la serie animada BARQI y sus amigos, el barquito de papel mascota de Librería El Barquito de Los Ángeles. Muestra los episodios de un minuto con su reproductor, los personajes, la historia de la librería desde 1978 y los cuadernos para colorear. Colores vivos de dibujo animado sobre azul noche y crema. Incluye Aprende inglés con BARQI, 10 lecciones para las primeras palabras en inglés.">
 <meta name="description" content="BARQI y sus amigos: la serie animada de Librería El Barquito, Los Ángeles. Episodios de un minuto, personajes y cuadernos para colorear.">
 <meta property="og:title" content="BARQI y sus amigos">
 <meta property="og:description" content="La serie animada de Librería El Barquito. ¡Zarpa con BARQI!">
@@ -58,6 +58,7 @@ nav ul a:hover{opacity:1;color:var(--sun)}
    <ul>
     <li><a href="#historia">La historia</a></li>
     <li><a href="#episodios">Episodios</a></li>
+    <li><a href="#ingles">Aprende inglés</a></li>
     <li><a href="#amigos">Personajes</a></li>
     <li><a href="#familia">La familia</a></li>
     <li><a href="#colorear">Para colorear</a></li>
@@ -112,6 +113,22 @@ nav ul a:hover{opacity:1;color:var(--sun)}
 .monster{display:grid;place-items:center;aspect-ratio:1;background:#5b3f8c}
 .monster svg{width:62%}
 </style>
+<style>
+#ingles{background:var(--navy);color:#fff}
+#ingles .lead{color:#cfd9e6}
+#ingles .ep{background:#fff;color:#1d2a3a}
+#ingles .ep p{color:#5b6575}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.words span{background:#fbf1dc;color:#1f3a5f;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+</style>
+<section id="ingles">
+ <div class="wrap">
+  <h2>Aprende inglés con BARQI</h2>
+  <p class="lead">My School Bag: 10 lecciones de 2 minutos para aprender las primeras 50 palabras en inglés desde cero. BARQI y sus amigos explican en español, la voz en inglés pronuncia cada palabra y luego es tu turno de repetir.</p>
+  <div class="eps" id="eng"></div>
+ </div>
+</section>
+
 <section id="amigos">
  <div class="wrap">
   <h2>La tripulación</h2>
@@ -239,6 +256,18 @@ const EPS=[
  {n:7,t:"Pegui al rescate",d:"En la tormenta, el equipo se mantiene unido.",v:"media/ep7.mp4",p:"media/p7.jpg"},
  {n:8,t:"¡Zarpamos a clases!",d:"Final de temporada: ¡feliz año escolar!",v:"media/ep8.mp4",p:"media/p8.jpg"}
 ];
+const ENG=[
+ {n:101,g:"en",t:"Hello, BARQI! · ¡Hola, BARQI!",d:"Lección 1 de 10",w:["Hello", "Goodbye", "Yes", "No", "Friend"],v:"media/ingles/ingles-01.mp4",p:"media/ingles/p01.jpg"},
+ {n:102,g:"en",t:"My School Bag · Mi mochila",d:"Lección 2 de 10",w:["School bag", "Pencil", "Notebook", "Ruler", "Glue"],v:"media/ingles/ingles-02.mp4",p:"media/ingles/p02.jpg"},
+ {n:103,g:"en",t:"More Supplies · Más útiles",d:"Lección 3 de 10",w:["Eraser", "Scissors", "Crayons", "Book", "Sharpener"],v:"media/ingles/ingles-03.mp4",p:"media/ingles/p03.jpg"},
+ {n:104,g:"en",t:"Colors · Los colores",d:"Lección 4 de 10",w:["Red", "Blue", "Yellow", "Green", "White"],v:"media/ingles/ingles-04.mp4",p:"media/ingles/p04.jpg"},
+ {n:105,g:"en",t:"Numbers 1 to 5 · Números del 1 al 5",d:"Lección 5 de 10",w:["One", "Two", "Three", "Four", "Five"],v:"media/ingles/ingles-05.mp4",p:"media/ingles/p05.jpg"},
+ {n:106,g:"en",t:"Numbers 6 to 10 · Números del 6 al 10",d:"Lección 6 de 10",w:["Six", "Seven", "Eight", "Nine", "Ten"],v:"media/ingles/ingles-06.mp4",p:"media/ingles/p06.jpg"},
+ {n:107,g:"en",t:"Shapes · Las figuras",d:"Lección 7 de 10",w:["Circle", "Square", "Triangle", "Star", "Heart"],v:"media/ingles/ingles-07.mp4",p:"media/ingles/p07.jpg"},
+ {n:108,g:"en",t:"In the Classroom · En la sala de clases",d:"Lección 8 de 10",w:["Teacher", "Desk", "Chair", "Board", "Door"],v:"media/ingles/ingles-08.mp4",p:"media/ingles/p08.jpg"},
+ {n:109,g:"en",t:"Magic Words · Palabras mágicas",d:"Lección 9 de 10",w:["Please", "Thank you", "Sorry", "Help", "You're welcome"],v:"media/ingles/ingles-09.mp4",p:"media/ingles/p09.jpg"},
+ {n:110,g:"en",t:"I Have a Pencil! · ¡Tengo un lápiz!",d:"Lección 10 de 10",w:["I have a pencil", "It is red", "Two books", "Thank you, teacher", "Goodbye, friends"],v:"media/ingles/ingles-10.mp4",p:"media/ingles/p10.jpg"}
+];
 const CAST=[
  ["barqi","BARQI","Un barquito de papel valiente y curioso que conoce la lista de cada colegio."],
  ["lapi","Lapi","Un lápiz rapidísimo, siempre el primero en saludar."],
@@ -251,12 +280,13 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 document.getElementById("eps").innerHTML=EPS.map(e=>e.v
  ?`<button class="ep" data-ep="${e.n}"><div class="th"><img src="${e.p}" alt="" loading="lazy" width="800" height="450"><span class="n">${e.n?"Ep. "+e.n:"La historia"}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></button>`
  :`<a class="ep" href="${SERIE}"><div class="th"><div class="ext">Ver en elbarquito.cl</div><span class="n">Ep. ${e.n}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></a>`).join("");
+document.getElementById("eng").innerHTML=ENG.map(e=>`<button class="ep" data-ep="${e.n}"><div class="th"><img src="${e.p}" alt="" loading="lazy" width="800" height="450"><span class="n">Lección ${e.n-100}</span></div><div class="tx"><h3>${esc(e.t)}</h3><div class="words">${e.w.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div></button>`).join("");
 const MON=`<div class="monster"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M15 85C10 50 25 18 50 18s40 32 35 67c-8-6-14-6-18 0-6-6-12-6-17 0-5-6-11-6-17 0-5-6-10-6-18 0z" fill="#9b6fd6"/><circle cx="38" cy="46" r="9" fill="#fff"/><circle cx="62" cy="46" r="9" fill="#fff"/><circle cx="40" cy="48" r="4" fill="#1f3a5f"/><circle cx="60" cy="48" r="4" fill="#1f3a5f"/><path d="M36 66q14 10 28 0" stroke="#1f3a5f" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="66" y="58" width="22" height="28" rx="3" fill="#fbf1dc" transform="rotate(12 77 72)"/><path d="M70 66h14M70 72h14M70 78h10" stroke="#b9c2cf" stroke-width="2" transform="rotate(12 77 72)"/></svg></div>`;
 document.getElementById("cast").innerHTML=CAST.map(([k,n,d])=>`<article class="who">${k==="monstruo"?`<img src="media/c-monstruo.png" alt="${esc(n)}" loading="lazy" width="360" height="360" style="background:#5b3f8c;object-fit:contain">`:`<img src="media/c-${k}.jpg" alt="${esc(n)}" loading="lazy" width="360" height="360">`}<div class="tx"><h3>${esc(n)}</h3><p>${esc(d)}</p></div></article>`).join("");
 const dlg=document.getElementById("dlg"),vid=document.getElementById("vid"),T=document.getElementById("dlgT");
-const playable=EPS.filter(e=>e.v);let cur=0;
-function open(n){const i=playable.findIndex(e=>e.n===n);if(i<0)return;cur=i;load();if(!dlg.open)dlg.showModal();vid.play().catch(()=>{})}
-function load(){const e=playable[cur];T.textContent=e.n?`Ep. ${e.n} · ${e.t}`:e.t;vid.poster=e.p;vid.src=e.v}
+let playable=EPS.filter(e=>e.v);let cur=0;
+function open(n){playable=n>=100?ENG:EPS.filter(e=>e.v);const i=playable.findIndex(e=>e.n===n);if(i<0)return;cur=i;load();if(!dlg.open)dlg.showModal();vid.play().catch(()=>{})}
+function load(){const e=playable[cur];T.textContent=e.n>=100?`Lección ${e.n-100} · ${e.t}`:(e.n?`Ep. ${e.n} · ${e.t}`:e.t);vid.poster=e.p;vid.src=e.v}
 function step(d){cur=(cur+d+playable.length)%playable.length;load();vid.play().catch(()=>{})}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-ep]");if(b){ev.preventDefault();open(+b.dataset.ep)}});
 document.getElementById("close").onclick=()=>dlg.close();
