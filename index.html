@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BARQI y sus amigos</title>
+<title>BARQI y sus amigos · El Barquito: un viaje que continúa</title>
 <meta name="claude:search" content="Sitio infantil de la serie animada BARQI y sus amigos, el barquito de papel mascota de Librería El Barquito de Los Ángeles. Muestra los episodios de un minuto con su reproductor, los personajes, la historia de la librería desde 1978 y los cuadernos para colorear. Colores vivos de dibujo animado sobre azul noche y crema.">
 <meta name="description" content="BARQI y sus amigos: la serie animada de Librería El Barquito, Los Ángeles. Episodios de un minuto, personajes y cuadernos para colorear.">
 <meta property="og:title" content="BARQI y sus amigos">
@@ -39,6 +39,7 @@ nav ul a:hover{opacity:1;color:var(--sun)}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center;padding:30px 0 70px}
 .hero h1{font-size:clamp(40px,6.5vw,72px);color:#fff}
 .hero h1 span{color:var(--sun)}
+.kick{font:700 15px Fredoka,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--sun)!important;margin:0 0 10px}
 .hero p{font-size:19px;color:#dfe7f1;max-width:32em}
 .hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
 .b1{background:var(--coral);color:#fff}.b2{background:#fff;color:var(--navy)}
@@ -55,22 +56,24 @@ nav ul a:hover{opacity:1;color:var(--sun)}
   <nav>
    <a class="logo" href="#inicio"><svg viewBox="0 0 80 60" aria-hidden="true"><path d="M40 4 26 34h28z" fill="#19b5a5"/><path d="M4 30h72L62 52H18z" fill="#fbf1dc"/><path d="M4 30l14 0 8 4z" fill="#f2685a"/><circle cx="33" cy="40" r="3.5" fill="#1f3a5f"/><circle cx="47" cy="40" r="3.5" fill="#1f3a5f"/></svg>BARQI</a>
    <ul>
+    <li><a href="#historia">La historia</a></li>
     <li><a href="#episodios">Episodios</a></li>
     <li><a href="#amigos">Personajes</a></li>
-    <li><a href="#historia">Historia</a></li>
+    <li><a href="#familia">La familia</a></li>
     <li><a href="#colorear">Para colorear</a></li>
    </ul>
   </nav>
   <div class="hero" id="inicio">
    <div>
-    <h1>BARQI <span>y sus amigos</span></h1>
-    <p>Un barquito de papel que cobró vida en el mesón de Librería El Barquito, en Los Ángeles. Con Lapi, Cuadi, Reglín y Pegui navega cada temporada escolar. Episodios de un minuto para ver en familia.</p>
+    <p class="kick">La historia principal · 2 minutos</p>
+    <h1>El Barquito: <span>un viaje que continúa</span></h1>
+    <p>Don Luis Alfredo y Leonor soñaron con una librería donde cada niño encontrara las herramientas para su futuro. Alfredo continuó ese sueño y, con Santino, nació BARQI: un barquito de papel para aprender juntos.</p>
     <div class="acts">
-     <button class="btn b1" data-ep="8">Ver el último episodio</button>
-     <a class="btn b2" href="#episodios">Todos los episodios</a>
+     <button class="btn b1" data-ep="0">Ver la historia</button>
+     <a class="btn b2" href="#episodios">Ver los episodios</a>
     </div>
    </div>
-   <button class="poster" data-ep="4" aria-label="Ver episodio 4, La lista perdida"><img src="media/hero.jpg" alt="BARQI junto a Lapi, Cuadi, Reglín y Pegui en la librería" width="1600" height="900"><span class="play">Ver episodio</span></button>
+   <button class="poster" data-ep="0" aria-label="Ver la historia, El Barquito: un viaje que continúa"><img src="media/historia-poster.jpg" alt="Santino frente al barquito de papel que empieza a brillar en la librería" width="1280" height="720"><span class="play">Ver la historia</span></button>
   </div>
  </div>
 </header>
@@ -126,7 +129,7 @@ nav ul a:hover{opacity:1;color:var(--sun)}
 .steps b{font:700 26px Fredoka,sans-serif;color:var(--sun);display:block}
 .quote{font:700 clamp(30px,4.5vw,48px)/1.1 Fredoka,sans-serif;color:#fff}
 .quote small{display:block;font:400 17px Nunito,sans-serif;color:#cfd9e6;margin-top:14px}
-#historia img{width:100%;border-radius:20px;margin-top:24px;display:block}
+#historia img{width:100%;height:auto;border-radius:20px;margin-top:24px;display:block}
 @media(max-width:820px){.hist{grid-template-columns:1fr}}
 </style>
 <section id="historia">
@@ -134,14 +137,34 @@ nav ul a:hover{opacity:1;color:var(--sun)}
   <div>
    <h2>Una historia que sigue navegando</h2>
    <ol class="steps">
-    <li><b>1978</b>Don Luis Sufán abre un pequeño puesto de 3 × 3 metros en la Vega Techada de Los Ángeles y lo llama El Barquito.</li>
+    <li><b>1978</b>Don Luis Alfredo Sufán y Leonor Sufán abren un pequeño puesto de 3 × 3 metros en la Vega Techada de Los Ángeles: El Barquito.</li>
     <li><b>1997</b>La librería se instala en su local de Rengo 351.</li>
-    <li><b>Hoy</b>Los papás que compraban aquí de niños vuelven con sus hijos. BARQI nace para contarles esa historia.</li>
+    <li><b>Hoy</b>Alfredo Sufán continúa el sueño familiar. Los papás que compraban aquí de niños vuelven con sus hijos, y BARQI nace para aprender juntos.</li>
+   </ol>
+   <button class="btn b1" data-ep="0" style="margin-top:26px">Ver la historia en video</button>
+   <ol hidden>
    </ol>
   </div>
   <div>
-   <p class="quote">«Hay que seguir navegando».<small>Don Luis Sufán, fundador de Librería El Barquito</small></p>
-   <img src="media/p6.jpg" alt="Escena del episodio 6, Viaje a 1978" width="800" height="450" loading="lazy">
+   <p class="quote">«Hay que seguir navegando».<small>Don Luis Alfredo Sufán, fundador de Librería El Barquito</small></p>
+   <img src="media/historia-poster.jpg" alt="Escena de El Barquito: un viaje que continúa" width="1280" height="720" loading="lazy">
+  </div>
+ </div>
+</section>
+
+
+<style>
+#familia .cast .who img{background:#fbf1dc;object-fit:contain}
+</style>
+<section id="familia">
+ <div class="wrap">
+  <h2>La familia de El Barquito</h2>
+  <p class="lead">Cuatro generaciones navegando juntas.</p>
+  <div class="cast">
+   <article class="who"><img src="media/f-luis.jpg" alt="Don Luis Alfredo dibujado" loading="lazy" width="360" height="360"><div class="tx"><h3>Don Luis Alfredo</h3><p>Fundador. Su frase sigue guiando la librería: «Hay que seguir navegando».</p></div></article>
+   <article class="who"><img src="media/f-leonor.jpg" alt="Leonor dibujada" loading="lazy" width="360" height="360"><div class="tx"><h3>Leonor</h3><p>Fundadora. Soñó junto a don Luis Alfredo un lugar para el futuro de cada niño.</p></div></article>
+   <article class="who"><img src="media/f-alfredo.jpg" alt="Alfredo dibujado con gorra" loading="lazy" width="360" height="360"><div class="tx"><h3>Alfredo</h3><p>Segunda generación. Recibió la misión de continuar el sueño familiar.</p></div></article>
+   <article class="who"><img src="media/f-santi.jpg" alt="Santi dibujado con remera celeste" loading="lazy" width="360" height="360"><div class="tx"><h3>Santi</h3><p>Nieto de Alfredo. Curioso y aventurero, es el niño que juega con BARQI.</p></div></article>
   </div>
  </div>
 </section>
@@ -206,6 +229,7 @@ dialog button{min-width:44px;min-height:44px;border-radius:999px;border:0;backgr
 {
 const SERIE="https://www.elbarquito.cl/la-serie-de-barqi";
 const EPS=[
+ {n:0,t:"El Barquito: un viaje que continúa",d:"La historia de la familia Sufán y el nacimiento de BARQI. Dos minutos para ver en familia.",v:"media/historia.mp4",p:"media/historia-poster.jpg"},
  {n:1,t:"¡Nace BARQI!",d:"Una hoja de papel cobra vida en el mesón y conoce a sus nuevos amigos.",v:"media/ep1.mp4",p:"media/p1.jpg"},
  {n:2,t:"El Monstruo de las Listas",d:"Una tormenta morada despierta al monstruo que siempre pide más útiles.",v:"media/ep2.mp4",p:"media/p2.jpg"},
  {n:3,t:"Rumbo al nuevo puerto",d:"BARQI descubre un puerto nuevo… ¡en el celular!",v:"media/ep3.mp4",p:"media/p3.jpg"},
@@ -225,14 +249,14 @@ const CAST=[
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("eps").innerHTML=EPS.map(e=>e.v
- ?`<button class="ep" data-ep="${e.n}"><div class="th"><img src="${e.p}" alt="" loading="lazy" width="800" height="450"><span class="n">Ep. ${e.n}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></button>`
+ ?`<button class="ep" data-ep="${e.n}"><div class="th"><img src="${e.p}" alt="" loading="lazy" width="800" height="450"><span class="n">${e.n?"Ep. "+e.n:"La historia"}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></button>`
  :`<a class="ep" href="${SERIE}"><div class="th"><div class="ext">Ver en elbarquito.cl</div><span class="n">Ep. ${e.n}</span></div><div class="tx"><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p></div></a>`).join("");
 const MON=`<div class="monster"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M15 85C10 50 25 18 50 18s40 32 35 67c-8-6-14-6-18 0-6-6-12-6-17 0-5-6-11-6-17 0-5-6-10-6-18 0z" fill="#9b6fd6"/><circle cx="38" cy="46" r="9" fill="#fff"/><circle cx="62" cy="46" r="9" fill="#fff"/><circle cx="40" cy="48" r="4" fill="#1f3a5f"/><circle cx="60" cy="48" r="4" fill="#1f3a5f"/><path d="M36 66q14 10 28 0" stroke="#1f3a5f" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="66" y="58" width="22" height="28" rx="3" fill="#fbf1dc" transform="rotate(12 77 72)"/><path d="M70 66h14M70 72h14M70 78h10" stroke="#b9c2cf" stroke-width="2" transform="rotate(12 77 72)"/></svg></div>`;
 document.getElementById("cast").innerHTML=CAST.map(([k,n,d])=>`<article class="who">${k==="monstruo"?`<img src="media/c-monstruo.png" alt="${esc(n)}" loading="lazy" width="360" height="360" style="background:#5b3f8c;object-fit:contain">`:`<img src="media/c-${k}.jpg" alt="${esc(n)}" loading="lazy" width="360" height="360">`}<div class="tx"><h3>${esc(n)}</h3><p>${esc(d)}</p></div></article>`).join("");
 const dlg=document.getElementById("dlg"),vid=document.getElementById("vid"),T=document.getElementById("dlgT");
 const playable=EPS.filter(e=>e.v);let cur=0;
 function open(n){const i=playable.findIndex(e=>e.n===n);if(i<0)return;cur=i;load();if(!dlg.open)dlg.showModal();vid.play().catch(()=>{})}
-function load(){const e=playable[cur];T.textContent=`Ep. ${e.n} · ${e.t}`;vid.poster=e.p;vid.src=e.v}
+function load(){const e=playable[cur];T.textContent=e.n?`Ep. ${e.n} · ${e.t}`:e.t;vid.poster=e.p;vid.src=e.v}
 function step(d){cur=(cur+d+playable.length)%playable.length;load();vid.play().catch(()=>{})}
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-ep]");if(b){ev.preventDefault();open(+b.dataset.ep)}});
 document.getElementById("close").onclick=()=>dlg.close();
